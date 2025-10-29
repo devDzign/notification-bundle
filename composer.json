@@ -1,0 +1,24 @@
+{
+    "name": "mch/notification-bundle",
+    "description": "Multi-channel notification system",
+    "type": "symfony-bundle",
+    "require": {
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Mch\\NotificationBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Mch\\NotificationBundle\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "mchabour",
+            "email": "mourad.chabour@inter-invest.fr"
+        }
+    ]
+}
